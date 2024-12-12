@@ -24,7 +24,10 @@ mono color
 
 ![image](https://github.com/user-attachments/assets/e6194584-6f89-43e8-9b9c-8efe40a81c1b)
 
-color
+
+![mørkblå](https://github.com/user-attachments/assets/f8ec3d3c-82c7-478c-b8df-31c5794e94b0)
+
+color 
 
 ![image](https://github.com/user-attachments/assets/b90e625f-2060-44eb-b648-bd9f56adba95)
 
