@@ -1,4 +1,4 @@
-[Welcome to the cellular-automata-post wiki!
+[Welcome to the  wiki!
 ](https://github.com/barionleg/cellular-automata-post/wiki/)
 
 
@@ -7,6 +7,13 @@ https://barionleg.github.io/cellular-automata-post/
 
 [![image](https://github.com/barionleg/cellular-automata-post/assets/102619282/43c11c6d-966a-4a81-9c16-2299a3fb4c5e)
 ](https://barionleg.github.io/cellular-automata-post/)
+
+# mvnrepository.com/artifact/com.zaxxer
+
+https://mvnrepository.com/artifact/com.zaxxer
+
+![image](https://github.com/user-attachments/assets/4d956cb3-fd2b-4228-ac21-0d4de2b5113a)
+
 
 Piniaple pill
 
