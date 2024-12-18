@@ -1,7 +1,12 @@
 https://github.com/barionleg/leaflet.control.opacity/wiki/Catalogue
 
-created: @morgen20241217_22:16_by_Æbarionleg
+created: @morgen20241218_5:11_by_Æbarionleg
 
+https://barionleg.github.io/leaflet.control.opacity/cinde7.html
+
+![image](https://github.com/user-attachments/assets/345da4d4-a6b2-4e45-a7b0-efdbe04760db)
+
+created @day before:
 
 https://barionleg.github.io/leaflet.control.opacity/csirap.html
 
