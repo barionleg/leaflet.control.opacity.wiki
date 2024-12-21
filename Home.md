@@ -44,4 +44,10 @@ mixed opacity
 
 ![image](https://github.com/user-attachments/assets/452d7a9f-0604-49a8-9cfa-a62a3757ae31)
 
+swipdex
+
+https://barionleg.github.io/leaflet.control.opacity/examples/swipdex.html
+
+
+![image](https://github.com/user-attachments/assets/0855529e-f792-49db-b353-55ef8e7b843b)
 
