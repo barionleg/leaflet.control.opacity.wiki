@@ -5,6 +5,11 @@ to look uPp https://basemaps.cartocdn.com/#12/48.8594/2.3092
 
 L.AutoGraticule.js
 
+https://barionleg.github.io/leaflet.control.opacity/cinde7.html
+
+![image](https://github.com/user-attachments/assets/3a3b0e56-ce9f-4243-953a-b0209e2a2d13)
+
+
 https://barionleg.github.io/leaflet.control.opacity/gindex.html
 
 ![image](https://github.com/user-attachments/assets/d81aded2-5410-4536-9f03-ba25c07e5228)
