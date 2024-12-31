@@ -1,6 +1,9 @@
 [Welcome to the leaflet.control.opacity wiki!
 ](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
+https://barionleg.github.io/leaflet.control.opacity/
+
+
 https://barionleg.github.io/leaflet.control.opacity/pi.html
 
 ![image](https://github.com/user-attachments/assets/544b0ea3-404f-4568-8b67-9ca33b189703)
