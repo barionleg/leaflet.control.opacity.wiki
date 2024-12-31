@@ -1,6 +1,8 @@
 [Welcome to the leaflet.control.opacity wiki!
 ](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
+# leaflet.control.opacity Twindex dbRhÄiN PARIS MAgiLövo
+
 https://barionleg.github.io/leaflet.control.opacity/
 
 
@@ -69,3 +71,4 @@ https://barionleg.github.io/leaflet.control.opacity/examples/swipdex.html
 
 ![image](https://github.com/user-attachments/assets/0855529e-f792-49db-b353-55ef8e7b843b)
 
+MÅdLოвA
