@@ -1,6 +1,16 @@
 [Welcome to the leaflet.control.opacity wiki!
 ](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
+https://barionleg.github.io/leaflet.control.opacity/pi.html
+
+![image](https://github.com/user-attachments/assets/544b0ea3-404f-4568-8b67-9ca33b189703)
+
+
+https://barionleg.github.io/leaflet.control.opacity/mp.html
+
+![image](https://github.com/user-attachments/assets/ae118f7f-243d-42a3-bb0c-5dc981d5a5b9)
+
+
 to look uPp https://basemaps.cartocdn.com/#12/48.8594/2.3092
 
 L.AutoGraticule.js
