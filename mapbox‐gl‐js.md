@@ -12,3 +12,6 @@ https://roahmlab.github.io/sel_map/
 ![image](https://github.com/user-attachments/assets/a67cf9d7-a847-445a-b586-367a7b1cd60a)
 
 
+https://developers.arcgis.com/javascript/latest/api-reference/esri-widgets-ElevationProfile.html
+
+![image](https://github.com/user-attachments/assets/99a020e1-4ef4-4764-82e0-b54cc9676c65)
