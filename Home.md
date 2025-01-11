@@ -5,6 +5,10 @@ https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
 
 ![image](https://github.com/user-attachments/assets/b4433d1e-2e0d-4ff8-ac58-9ba8339be2f1)
 
+30% Opacity
+
+![image](https://github.com/user-attachments/assets/35eed20c-dfb6-4cc1-9cec-999fbca82426)
+
 
 # leaflet.control.opacity Twindex dbRhÄiN PARIS MAgiLövo
 
