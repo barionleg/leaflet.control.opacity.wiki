@@ -1,6 +1,8 @@
 [Welcome to the leaflet.control.opacity wiki!
 ](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
+have to integre: https://github.com/barionleg/leaflet.control.opacity/wiki/x_y_z_services
+
 https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
 
 ![image](https://github.com/user-attachments/assets/b4433d1e-2e0d-4ff8-ac58-9ba8339be2f1)
