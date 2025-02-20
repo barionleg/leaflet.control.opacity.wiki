@@ -1,6 +1,13 @@
 [Welcome to the leaflet.control.opacity wiki!
 ](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
+#### [db_RenoIR's_℞჻:.Cloude_Monet_on_OCKBAP_©KARTAN_med_tidningeჼ_ИСКРЫСТАЛИНСК_alt._ИЗВЕСТИЯR₾ი](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
+
+# Permanent mapimage layout with 50% opacity @: https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html
+
+[![image](https://github.com/user-attachments/assets/df0fa7b9-a7f2-4028-9b7b-61a31857f26b)
+](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
+
 have to integre: https://github.com/barionleg/leaflet.control.opacity/wiki/x_y_z_services
 
 https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
