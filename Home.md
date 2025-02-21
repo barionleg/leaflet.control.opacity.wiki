@@ -95,6 +95,8 @@ https://barionleg.github.io/leaflet.control.opacity/examples/swipdex.html
 
 ![image](https://github.com/user-attachments/assets/0855529e-f792-49db-b353-55ef8e7b843b)
 
+#### At finish of image on map overlays, to create:
+
 
 https://github.com/barionleg/xyzservices/wiki
 
