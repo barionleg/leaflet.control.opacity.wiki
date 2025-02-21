@@ -8,7 +8,7 @@
 [![image](https://github.com/user-attachments/assets/df0fa7b9-a7f2-4028-9b7b-61a31857f26b)
 ](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
 
-have to integre: https://github.com/barionleg/leaflet.control.opacity/wiki/x_y_z_services
+have to integre: https://github.com/barionleg/leaflet.control.opacity/wiki/x_y_z_services  & [©hemiCli](https://github.com/barionleg/chemfiles/wiki) [files](https://cclib.github.io/) to schow uPp all MONUMENTAL MAPS in SeQuenced form
 
 https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
 
