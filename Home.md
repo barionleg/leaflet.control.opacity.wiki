@@ -104,4 +104,11 @@ https://xyzservices.readthedocs.io/en/stable/
 
 ![image](https://github.com/user-attachments/assets/819522e7-39fa-4c4e-a83a-21a7c72f24bb)
 
+##### & uPpdate ©hemiCli 
+
+[Welcome to the chemfiles wiki!](https://github.com/barionleg/chemfiles/wiki/Home/)
+
+
+## Chemfiles: a library for reading and writing chemistry files
+
 MÅdLოвA
