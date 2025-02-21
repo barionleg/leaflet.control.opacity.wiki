@@ -95,4 +95,11 @@ https://barionleg.github.io/leaflet.control.opacity/examples/swipdex.html
 
 ![image](https://github.com/user-attachments/assets/0855529e-f792-49db-b353-55ef8e7b843b)
 
+
+https://github.com/barionleg/xyzservices/wiki
+
+https://xyzservices.readthedocs.io/en/stable/
+
+![image](https://github.com/user-attachments/assets/819522e7-39fa-4c4e-a83a-21a7c72f24bb)
+
 MÅdLოвA
