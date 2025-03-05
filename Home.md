@@ -3,6 +3,11 @@
 
 #### [db_RenoIR's_℞჻:.Cloude_Monet_on_MOCKBAP_©KARTAN_med_tidningeჼ_ИСКРЫСТАЛИНСК_alt._ИЗВЕСТИЯR₾ი](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
 
+20250305 dedicated to my fader
+
+![WMAP_07_ck_sign](https://github.com/user-attachments/assets/945e3df3-1a0d-4e16-8504-a5bfd3091383)
+
+
 # Permanent mapimage layout with 50% opacity @: https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html
 
 [![image](https://github.com/user-attachments/assets/df0fa7b9-a7f2-4028-9b7b-61a31857f26b)
