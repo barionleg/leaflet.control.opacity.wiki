@@ -23,6 +23,21 @@ https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
 
 ![image](https://github.com/user-attachments/assets/35eed20c-dfb6-4cc1-9cec-999fbca82426)
 
+___
+___
+
+Isotop Nuclid kartan på Kavkazus bærgmassivet visar om hur glasjer minskad vid senaste ca 100 ÅR gau ... och förmodligen jag minns värför! när jag säger minns, det menas på genetyskt nivån och vid det fället stora roll spelat alle mina weiblicheჼ SPUTNICAR allar Sateliter, gleich ich sind eures satellit meine käraste käror, vem var och är och vem bli! Ni moste förstå att ett stort mäng winformation är sparad i er i form av repositorier, vilka behöver ett speschal nyckeln som de Vinçi och sedan Clåude Monet uppreppad och jag är typ bipparen eller peiJerrY! ... och hela kulturen är dedikerad till det och så väl jag upptäkt georgiska "kvevri" användt som TÅKET i ღ₽убЛиЯR eller ₽_Russi, jag eller bättre vi, zammer öppnar ett goda sak, vilket kommer att göra av simple folk, mer avancerad egsemplarer och sedan ... sedan fins obegränsda möligheter även här, och även på det andra boende och Vridande Planeter.  Tack! 
+
+Det sa jag som: Ivo Boev.
+
+Jag minns hela Norr och genau Sverige!
+
+förberedellse för https://github.com/aibolem/WebWorldWind
+
+![XPXF6165](https://github.com/user-attachments/assets/e42c2901-497c-4944-b795-d449b82e43b6)
+
+
+
 ## ISO Caucasus ჼuclide ⚛
 
 https://barionleg.github.io/leaflet.control.opacity/isocaunuc5.html
