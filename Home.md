@@ -148,4 +148,4 @@ https://barionleg.github.io/leaflet.control.opacity/b-index.html
 
 ## Chemfiles: a library for reading and writing chemistry files
 
-MÅdLოвA
+[MÅdLოвA](https://github.com/barionleg/eolov-leaflet-rotate/wiki)
