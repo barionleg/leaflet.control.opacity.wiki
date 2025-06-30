@@ -138,6 +138,12 @@ https://xyzservices.readthedocs.io/en/stable/
 [Welcome to the chemfiles wiki!](https://github.com/barionleg/chemfiles/wiki/Home/)
 
 
+https://barionleg.github.io/leaflet.control.opacity/b-index.html
+
+![image](https://github.com/user-attachments/assets/83877143-4244-4bd4-8daf-7cf80b9b0a49)
+
+
+
 ## Chemfiles: a library for reading and writing chemistry files
 
 MÅdLოвA
