@@ -4,6 +4,8 @@
 
 https://www.youtube.com/@Aibolem
 
+<img src="https://raw.githubusercontent.com/barionleg/openweather-project/refs/heads/main/images/grotthuss_mechanism_eyar_charlie_charlin.gif">
+
 #### [db_RenoIR's_℞჻:.Cloude_Monet_on_MOCKBAP_©KARTAN_med_tidningeჼ_ИСКРЫСТАЛИНСК_alt._ИЗВЕСТИЯR₾ი](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
 
 20250305 dedicated to my fader
