@@ -1,6 +1,6 @@
 [Welcome to the leaflet.control.opacity wiki!](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
-*იhakli Cha₽lin* Presenms:
+*იhakli Cha₽ლიn* Presenms:
 
 
 
