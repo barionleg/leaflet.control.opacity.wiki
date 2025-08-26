@@ -1,5 +1,8 @@
-[Welcome to the leaflet.control.opacity wiki!
-](https://github.com/barionleg/leaflet.control.opacity/wiki)
+[Welcome to the leaflet.control.opacity wiki!](https://github.com/barionleg/leaflet.control.opacity/wiki)
+
+*იhakli Cha₽lin* Presenms:
+
+
 
 #### [db_RenoIR's_℞჻:.Cloude_Monet_on_MOCKBAP_©KARTAN_med_tidningeჼ_ИСКРЫСТАЛИНСК_alt._ИЗВЕСТИЯR₾ი](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
 
