@@ -6,6 +6,8 @@ https://www.youtube.com/@Aibolem
 
 <img src="https://github.com/barionleg/openweather-project/blob/main/images/grotthuss_mechanism_eyar_charlie_charlin_1000.gif">
 
+https://barionleg.github.io/leaflet.control.opacity/Amix.html
+
 all in one OSM: https://barionleg.github.io/leaflet.control.opacity/amix2.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8f3a962c-85f4-4c39-b68b-c6271a724759" />
