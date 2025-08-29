@@ -10,6 +10,14 @@ all in one OSM: https://barionleg.github.io/leaflet.control.opacity/amix2.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8f3a962c-85f4-4c39-b68b-c6271a724759" />
 
+# PARIS TWINdEX
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3e7d0855-3b17-4607-b956-f04138e2cb4a" />
+
+# MOCKBAPEKA & Δ Σ ი C.MONET
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7ae47b26-1358-48dc-97c3-1254d39d116d" />
+
 
 all in one MEIRUNE: https://barionleg.github.io/leaflet.control.opacity/amix3.html
 
