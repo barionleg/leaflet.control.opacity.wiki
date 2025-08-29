@@ -6,6 +6,16 @@ https://www.youtube.com/@Aibolem
 
 <img src="https://github.com/barionleg/openweather-project/blob/main/images/grotthuss_mechanism_eyar_charlie_charlin_1000.gif">
 
+all in one OSM: https://barionleg.github.io/leaflet.control.opacity/amix2.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8f3a962c-85f4-4c39-b68b-c6271a724759" />
+
+
+all in one MEIRUNE: https://barionleg.github.io/leaflet.control.opacity/amix3.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6553b3fb-4289-4bf3-a44a-11f695633f4a" />
+
+
 #### [db_RenoIR's_℞჻:.Cloude_Monet_on_MOCKBAP_©KARTAN_med_tidningeჼ_ИСКРЫСТАЛИНСК_alt._ИЗВЕСТИЯR₾ი](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
 
 20250305 dedicated to my fader
