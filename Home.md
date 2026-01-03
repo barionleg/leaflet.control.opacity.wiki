@@ -90,7 +90,7 @@ förberedellse för https://github.com/aibolem/WebWorldWind
 
 ## ISO Caucasus ჼuclide ⚛
 
-https://barionleg.github.io/leaflet.control.opacity/isocaunuc5.html
+https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
 
 ![image](https://github.com/user-attachments/assets/bbdd5950-0e24-4ef7-bd0e-28c11c2c43d0)
 
