@@ -22,7 +22,9 @@ all in one OSM: https://barionleg.github.io/leaflet.control.opacity/amix2.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7ae47b26-1358-48dc-97c3-1254d39d116d" />
 
-# ISOCAUNUC ISOTOPE TABLE CAUCASUS (öben) NUCLIDES
+# [ISOCAUNUC ISOTOPE TABLE CAUCASUS (öben) NUCLIDES](https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html)
+
+https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f57914b8-a975-44be-b497-148265a3bbee" />
 
