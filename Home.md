@@ -6,7 +6,7 @@ https://www.youtube.com/@Aibolem
 
 <!--<img src="https://github.com/barionleg/openweather-project/blob/main/images/grotthuss_mechanism_eyar_charlie_charlin_1000.gif">-->
 
-<img width="259" height="126" alt="image" src="https://github.com/barionleg/openweather-project/blob/main/images/grotthuss_mechanism_eyar_charlie_charlin_1000.gif>-->
+<img width="259" height="126" alt="image" src="https://github.com/barionleg/openweather-project/blob/main/images/grotthuss_mechanism_eyar_charlie_charlin_1000.gif>
 
 # [https://barionleg.github.io/leaflet.control.opacity/dph.html](https://barionleg.github.io/leaflet.control.opacity/dph.html)
 
