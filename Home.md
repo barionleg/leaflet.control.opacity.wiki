@@ -12,6 +12,18 @@ https://www.youtube.com/@Aibolem
 
 <img width="959" height="526" alt="image" src="https://github.com/user-attachments/assets/6d64b4ea-782a-4588-9bc2-814a7995f38e" />
 
+Thanks for!:
+
+<img width="511" height="37" alt="image" src="https://github.com/user-attachments/assets/d941e072-b4a2-46e2-8674-1cc0104bb7b4" />
+
+
+Paris Lines image from internet (bigger size image, then possible to publish in wiki): 
+
+<img width="600" height="600" alt="paris-lines-map" src="https://github.com/user-attachments/assets/7c693639-6568-46ad-9da6-a31ab523bd9d" />
+
+
+
+_________________
 
 # Aded search item: https://github.com/barionleg/leaflet.control.opacity/wiki/search_by_leaflet%E2%80%90control%E2%80%90geocoder
 
