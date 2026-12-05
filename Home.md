@@ -4,7 +4,14 @@
 
 https://www.youtube.com/@Aibolem
 
-<img src="https://github.com/barionleg/openweather-project/blob/main/images/grotthuss_mechanism_eyar_charlie_charlin_1000.gif">
+<!--<img src="https://github.com/barionleg/openweather-project/blob/main/images/grotthuss_mechanism_eyar_charlie_charlin_1000.gif">-->
+
+<img width="259" height="126" alt="image" src="https://github.com/barionleg/openweather-project/blob/main/images/grotthuss_mechanism_eyar_charlie_charlin_1000.gif>-->
+
+# [https://barionleg.github.io/leaflet.control.opacity/dph.html](https://barionleg.github.io/leaflet.control.opacity/dph.html)
+
+<img width="959" height="526" alt="image" src="https://github.com/user-attachments/assets/6d64b4ea-782a-4588-9bc2-814a7995f38e" />
+
 
 # Aded search item: https://github.com/barionleg/leaflet.control.opacity/wiki/search_by_leaflet%E2%80%90control%E2%80%90geocoder
 
