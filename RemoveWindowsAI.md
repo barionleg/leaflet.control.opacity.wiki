@@ -2,6 +2,10 @@
 
 why? look on quality of maded job and they want to say they are mygen when they say "Schengen". I never had even sex with lokal wemens, and with robots att all! :)
 
+_ I not say nothing, about that verk of LeoHardo, where he compare robobrain SER_VO with Humanbrain (PÄR_I$_TWINDEX_HJÄRNVÄG_Servo) indexation at listerning of Classic Music from my family, and it's means yours too, if you arn't oogl'e (ugly) made bot! bit saat ira cli dabai! :)
+
+_ I hope a few of my "46" Chromesomes will arrive to support IngeniEuroppE ... if not, that are those choise, if they are category who stop listerning music after they knew composer are junkey ...
+
 <img width="600" height="600" alt="I0=AI_created_after_yestarday_my_comments" src="https://github.com/user-attachments/assets/bb0bd69a-d3f6-4d9d-8615-c583a4dfa362" />
 
 
