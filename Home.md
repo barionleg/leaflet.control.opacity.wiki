@@ -1,5 +1,11 @@
 [Welcome to the leaflet.control.opacity wiki!](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
+[XVIII twindex paris hjarnvag gin Ingenieuroppaurora](https://github.com/barionleg/eo-runic-unicode-talatvargi-bargustereich/wiki)
+
+[ᚴᛋᚢᛁᛁᛁ᛫ᛏᚢᛁᚾᛏᛁᚴᛋ᛫ᛒᛅᚱᛁᛋ᛫ᚼᛁᛅᚱᚾᚢᛅᚴ᛫ᚴᛁᚾ᛫ᛁᚴᛁᚾᛁᛁᚢᚱᚢᛒᛒᛅᚢᚱᚢᚱᛅ](https://barionleg.github.io/eo-runic-unicode-talatvargi-bargustereich/)
+
+https://barionleg.github.io/leaflet.control.opacity/
+
 https://barionleg.github.io/leaflet.control.opacity/parisertwindex.html
 
 <img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/5d21334b-17c2-42ba-bbdd-854b68cbfa78" />
