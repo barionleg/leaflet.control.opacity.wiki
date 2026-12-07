@@ -1,5 +1,10 @@
 [Welcome to the RemoveWindowsAI wiki!](https://github.com/barionleg/RemoveWindowsAI/wiki/Home/)
 
+why? look on quality of maded job and they want to say they are mygen when they say "Schengen". I never had even sex with lokal wemens, and with robots att all! :)
+
+<img width="6000" height="6000" alt="I0=AI_created_after_yestarday_my_comments" src="https://github.com/user-attachments/assets/bb0bd69a-d3f6-4d9d-8615-c583a4dfa362" />
+
+
 
 https://web.archive.org/web/20260918132526/https://github.com/zoicware/RemoveWindowsAI/tree/main
 
