@@ -12,7 +12,7 @@ Verst Creator/delvis tålkning av ckod ckompositör:
 
 **28°7°1974**。=჻。°© = Sjuåtta gånger Sju gånger etttusenniahundradsjuttionfyra = distance_to_the_moon av 
 
-[IRAGLΛV₾ МÆРЗСКИЙ (i.bARDavelid3e)](https://github.com/aibolem/db/wiki/*Audiobook_db)
+[IRAGLΛV₾ МÆРЗСКИЙ (i.bARDavelid3e♡)](https://github.com/aibolem/db/wiki/*Audiobook_db)
 
 
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/f3a6afed-133a-4691-8af6-e2bc30aa37b1" />
