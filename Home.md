@@ -1,5 +1,14 @@
 [Welcome to the leaflet.control.opacity wiki!](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f3a6afed-133a-4691-8af6-e2bc30aa37b1" />
+
+
+https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
+
+
+
+
+
 [XVIII twindex paris hjarnvag gin Ingenieuroppaurora](https://github.com/barionleg/eo-runic-unicode-talatvargi-bargustereich/wiki)
 
 [ᚴᛋᚢᛁᛁᛁ᛫ᛏᚢᛁᚾᛏᛁᚴᛋ᛫ᛒᛅᚱᛁᛋ᛫ᚼᛁᛅᚱᚾᚢᛅᚴ᛫ᚴᛁᚾ᛫ᛁᚴᛁᚾᛁᛁᚢᚱᚢᛒᛒᛅᚢᚱᚢᚱᛅ](https://barionleg.github.io/eo-runic-unicode-talatvargi-bargustereich/)
