@@ -1,5 +1,13 @@
 [Welcome to the leaflet.control.opacity wiki!](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
+_**Vem_som_skappat_det_himlavalvet med sitt makt och kraft igenom**_
+
+_**övan på är med maktigt sällan og vidarkommit åt levanden,**_
+
+_**gav till mannen gått det landet fullt med oberäknad färger,**_
+
+_**och vid slutet av det eran länk han varje kung och jarlar.**_
+
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/f3a6afed-133a-4691-8af6-e2bc30aa37b1" />
 
 
