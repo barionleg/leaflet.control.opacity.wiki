@@ -1,12 +1,33 @@
 [MOCKBA.Pu](https://github.com/barionleg/leaflet.control.opacity/wiki/MOCKBA.Pu)
 
+# MOCKBA (MOSCOW) HJÄRNVÄG BRAIN view over at listerning of Classic Music
+
+# 90% opacity
+
+https://barionleg.github.io/leaflet.control.opacity/MOCKBA.html
+
+<img width="948" height="439" alt="image" src="https://github.com/user-attachments/assets/a55270c2-6dc1-4131-ae5c-1b5d1fedd3fa" />
+
+# 40% opacity
+
+https://barionleg.github.io/leaflet.control.opacity/MOCKBAP.html
+
+<img width="950" height="440" alt="image" src="https://github.com/user-attachments/assets/aca12dac-1ce1-4c61-ad6b-f8314a96398c" />
+
+# Alternative at [KML](https://github.com/aibolem/kml/wiki/MOCKBA.Pu)
+
 
 https://aibolem.github.io/kml/kml/moscow.html
 
 <img width="778" height="540" alt="image" src="https://github.com/user-attachments/assets/07e4fd59-7990-49b7-85b8-bd28b2eece17" />
 
+___
+___
 
-https://barionleg.github.io/leaflet.control.opacity/dph.html
+# PARIS TWINDEX HJÄRNVÄG BRAIN view from side at listerning of Classic Music
+
+
+https://barionleg.github.io/leaflet.control.opacity/parisertwindex.html
 
 <img width="960" height="539" alt="image" src="https://github.com/user-attachments/assets/4f5bed66-1c95-4dc4-8117-910f07bc6f1d" />
 
