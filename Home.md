@@ -99,7 +99,7 @@ https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f57914b8-a975-44be-b497-148265a3bbee" />
 
 
-all in one MEIRUNE: https://barionleg.github.io/leaflet.control.opacity/amix3.html
+all in one MIERUNE: https://barionleg.github.io/leaflet.control.opacity/amix3.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6553b3fb-4289-4bf3-a44a-11f695633f4a" />
 
