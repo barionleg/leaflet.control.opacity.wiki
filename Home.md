@@ -35,6 +35,11 @@ https://barionleg.github.io/leaflet.control.opacity/parisertwindex.html
 <img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/5d21334b-17c2-42ba-bbdd-854b68cbfa78" />
 
 
+https://barionleg.github.io/leaflet.control.opacity/MOCKBA.html
+
+
+
+
 *[იhakli Cha₽ლიn](https://www.youtube.com/@Aibolem)* Presenms:
 
 https://www.youtube.com/@Aibolem
