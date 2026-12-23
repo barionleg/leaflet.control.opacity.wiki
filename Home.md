@@ -30,14 +30,25 @@ https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
 
 https://barionleg.github.io/leaflet.control.opacity/
 
+# PARIS TWINDEX HJÄRNVÄG BRAIN view from side at listerning of Classic Music
+
 https://barionleg.github.io/leaflet.control.opacity/parisertwindex.html
 
 <img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/5d21334b-17c2-42ba-bbdd-854b68cbfa78" />
 
+# MOCKBA (MOSCOW) HJÄRNVÄG BRAIN view over at listerning of Classic Music
+
+# 90% opacity
 
 https://barionleg.github.io/leaflet.control.opacity/MOCKBA.html
 
+<img width="948" height="439" alt="image" src="https://github.com/user-attachments/assets/a55270c2-6dc1-4131-ae5c-1b5d1fedd3fa" />
 
+# 40% opacity
+
+https://barionleg.github.io/leaflet.control.opacity/MOCKBAP.html
+
+<img width="950" height="440" alt="image" src="https://github.com/user-attachments/assets/aca12dac-1ce1-4c61-ad6b-f8314a96398c" />
 
 
 *[იhakli Cha₽ლიn](https://www.youtube.com/@Aibolem)* Presenms:
