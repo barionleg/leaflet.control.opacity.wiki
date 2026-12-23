@@ -15,7 +15,7 @@ MOCKBA first metro line
 
 # AibolemetrAbOт_mAPS
 
-K:\OFFWeb\metroen-cyclop-edy-linje-of-maps\mocpamenIjortem\images
+D:\KIM\K_Packard_Bell_253\OFFWeb\metroubahn\metroen-cyclop-edy-linje-of-maps\mocpamenIjortem
 
 ![image](https://github.com/user-attachments/assets/9710a9ba-7dd2-4ef1-96c0-b4050ad3cbd4)
 
