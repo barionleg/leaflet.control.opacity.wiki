@@ -3,9 +3,11 @@
 
 P_Rußi PhysiChemie d'wordginal enad:
 
-Шаблон: Интерактивная_схема_Московского_метрополитена
+Шаблон: [Интерактивная_схема_Московского_метрополитена](https://barionleg.github.io/jabillar/index.html)
 
 https://github.com/barionleg/jabillar/
+
+https://barionleg.github.io/jabillar/index.html
 
 ![image](https://github.com/barionleg/jabillar/assets/102619282/1d66d461-395b-4ef6-9776-76b52b7c4501)
 
